@@ -1,0 +1,9 @@
+/* You can add global styles to this file, and also import other style files */
+
+@import 'tailwindcss';
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: #030712; /* zinc-950/slate-950 style dark theme */
+  color: #f3f4f6; /* zinc-100 */
+}
